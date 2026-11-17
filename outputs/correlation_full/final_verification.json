@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "n_groups": 49864,
+  "unique_verdicts": 398912,
+  "independent_primary_icc": 0.5139609858875817,
+  "all_primary_and_six_pairwise_pooled_and_category_iccs_verified": true,
+  "run_code_and_all_input_hashes_verified": true,
+  "author_artifact_hashes_verified": true,
+  "prompt_coverage_complete": true,
+  "removed_smoke_artifacts": [
+    "outputs/correlation_smoke_2000",
+    "outputs/correlation_smoke_2000_repeat",
+    "tests/test_correlation.py"
+  ],
+  "comparison_script_sha256": "8e5d6a0c88e9189e8355d79cd4eafc52e02c85fa8da794abc7b5bfa7aabda473",
+  "results_sha256": {
+    "author_comparison.csv": "cb2e767a02f76dae2722d57bf39862a841f1ed41519450c51ae3f744cbda2dfe",
+    "author_comparison.json": "009d0be8131dbad204312a15069d6ffd169834ec1b5da99549ae8990189c37b3",
+    "categories.csv": "445faede03b93649d1393bf6f590d0408c3f9c8c8888c29ab212a36c47312431",
+    "comparison.md": "ab055656b2895b4ccd08640cb56a3f966f11ad1a9dafddbe53cc7e73448fb6a6",
+    "correlation.json": "c07854874919f8a9b07148704ec8f906e35cf533cebbc1e908412e85f9428515",
+    "degree_percent_diagnostic.json": "34aa7f9070af26ca13957796075b64f9a8ef3109f09e18cf928dfbcba5f9cdbd",
+    "manifest.json": "2e94cfcdd94d26da46481ecf7890e97521d30cfaf0542acd8e3ddab74e80b5a6",
+    "pairwise.csv": "22580c3b4f7fe1da0c4d34cfeb65911973038935f5be1a2b471522d9c219cf9e",
+    "pairwise.json": "989784f6c12aa870252a025f46f77711f01332ef8213059e8a2f6b404b401383",
+    "pilot_gate.log": "4c91cf8af7dda420de7b88fee2e420724b42396ec784fbe6f8bec4e6aff711d5",
+    "results.md": "9011e90237d28fe340329cf76861971ecbe898a5c935ebd07952bd58a81d378b",
+    "rule_verify.log": "ac83d32f819288f6e4a7c61da4e82d6c622c70705fc9bab0dadc6de889b076bf",
+    "validation.json": "5f7d1f94008cf4686c267b296606c58003114285f8ad70983bb26112555376d0"
+  }
+}

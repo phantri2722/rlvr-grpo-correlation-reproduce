@@ -1,0 +1,18 @@
+{
+  "arguments": {
+    "verdicts": "outputs/correlation_full/verdicts",
+    "out_dir": "outputs/verifier_judgment_icc",
+    "labels": null,
+    "only_model": null,
+    "n_boot": 400,
+    "seed": 7
+  },
+  "input_sha256": {
+    "outputs\\correlation_full\\verdicts\\sample_groups_verdicts.jsonl": "a3e8291f24335a0957e22d11575fd406d72fedb5ca91c811f144c1b0f66bc467"
+  },
+  "code_sha256": {
+    "verifier_icc.py": "38938675e70105aa47c71449c9565685fc80ea65a8cf464c2b9c7a1626c24980",
+    "pilot_gate.py": "12e3a261c3afd1047e35bce82fbf2f38109f9f37001cc6609faba3791477a99c",
+    "rule_verify.py": "e59a1cbf4b7aa5c45c7ffbab0a32fb4c65bb92cddc68f038c775c4847a626f62"
+  }
+}

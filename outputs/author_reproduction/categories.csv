@@ -1,0 +1,12 @@
+category,n_groups,icc,ci95_low,ci95_high,n_eff,status
+degree_percent,181,0.4629,0.2842,0.5714,1.887,ok
+interval_or_tuple,286,0.6693,0.6206,0.7181,1.407,ok
+large_numeric,462,0.4775,0.2081,0.6607,1.842,ok
+latex_frac,7692,0.4521,0.4235,0.4825,1.921,ok
+latex_sqrt,539,0.6251,0.4833,0.7217,1.488,ok
+latex_text_unit,4736,0.0351,-0.0005,0.0711,6.421,ok
+set_or_list,29,,,,,below_100_groups
+small_numeric,17145,0.42,0.3716,0.466,2.03,ok
+symbolic_other,15263,0.5443,0.4955,0.5843,1.663,ok
+trailing_period,27,,,,,below_100_groups
+trailing_whitespace,3504,0.071,0.0348,0.1104,5.345,ok

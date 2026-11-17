@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "independent_anova_verified_for_all_pooled_category_and_common_support_results": true,
+  "input_and_code_hashes_verified": true,
+  "previous_author_comparison_outputs_unchanged": true,
+  "automated_tests_passed": 6,
+  "mode": "verifier_judgment",
+  "notes": "Actual verifier-error ICC remains unavailable without independent correctness labels."
+}

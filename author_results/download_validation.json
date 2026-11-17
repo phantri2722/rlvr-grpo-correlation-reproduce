@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "git_blob_sha1_and_sha256_verified": true,
+  "total_bytes": 6196222,
+  "files": [
+    {
+      "path": "data/compass_sample/compass_sample.csv",
+      "verified": true,
+      "rows": 2525
+    },
+    {
+      "path": "data/compass_verdicts/compass_verdicts.jsonl",
+      "verified": true,
+      "rows": 2525
+    },
+    {
+      "path": "data/final/final_report.json",
+      "verified": true,
+      "rows": null
+    },
+    {
+      "path": "data/gate/gate_report.json",
+      "verified": true,
+      "rows": null
+    },
+    {
+      "path": "data/gate/gate_report_7b.json",
+      "verified": true,
+      "rows": null
+    },
+    {
+      "path": "data/gold/gate_report.json",
+      "verified": true,
+      "rows": null
+    },
+    {
+      "path": "data/gold/gate_report_7b.json",
+      "verified": true,
+      "rows": null
+    },
+    {
+      "path": "data/gold/gold_set_1p5b.csv",
+      "verified": true,
+      "rows": 5556
+    },
+    {
+      "path": "data/gold/gold_set_1p5b_manual_labeled.csv",
+      "verified": true,
+      "rows": 5556
+    }
+  ]
+}

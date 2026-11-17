@@ -1,0 +1,56 @@
+{
+  "n_groups": 181,
+  "disagreement_count_histogram": {
+    "0": 179,
+    "3": 1,
+    "5": 1
+  },
+  "reference_groups": {
+    "loose": 156,
+    "flex": 25
+  },
+  "source_groups": {
+    "deepmath": 117,
+    "gsm8k": 21,
+    "math": 43
+  },
+  "affected_groups": [
+    {
+      "group_id": "qwen25-1p5b::math-d6ecb1fb47a37857",
+      "reference": "flex",
+      "proxy_disagreement_count": 5,
+      "source": "math",
+      "gt_answer": "32 \\%",
+      "raw_answers": [
+        "32\\%",
+        "32\\%",
+        "32",
+        "32\\%",
+        "32\\%",
+        "32\\%",
+        "32",
+        "32"
+      ]
+    },
+    {
+      "group_id": "qwen25-1p5b::math-e1ec4aa29b358c7d",
+      "reference": "loose",
+      "proxy_disagreement_count": 3,
+      "source": "math",
+      "gt_answer": "(6,235^\\circ)",
+      "raw_answers": [
+        "(6, 55^\\circ)",
+        "(6, 235^\\circ)",
+        "(6, 125^\\circ)",
+        "(6, 55)",
+        "(6, 235^\\circ)",
+        "(6, 235^\\circ)",
+        "(6, 55^\\circ)",
+        "(6, 195^\\circ)"
+      ]
+    }
+  ],
+  "bootstrap_undefined_resamples": 56,
+  "bootstrap_defined_resamples": 344,
+  "bootstrap_ci_note": "Percentile interval excludes undefined zero-variance resamples and is conditional on a defined ICC; sparse signal (two affected groups) limits stability."
+}

@@ -1,0 +1,71 @@
+﻿{
+    "repository":  "https://github.com/ethxin0011/rlvr_group_correlation",
+    "commit":  "83d5f3ed2260e6b659ddd8b79297c6aa43fe6aec",
+    "downloaded_at_utc":  "2026-11-14T08:48:59.5403412Z",
+    "selection":  "All non-placeholder published data artifacts, excluding prompt inputs",
+    "files":  [
+                  {
+                      "path":  "data/compass_sample/compass_sample.csv",
+                      "url":  "https://raw.githubusercontent.com/ethxin0011/rlvr_group_correlation/83d5f3ed2260e6b659ddd8b79297c6aa43fe6aec/data/compass_sample/compass_sample.csv",
+                      "bytes":  1013717,
+                      "git_blob_sha1":  "01af7b375130fa5550d270730e780e77a08e6ec9",
+                      "sha256":  "157664992d83b7bcbb2474c886e22c37d59b8a676acd2d01abd38fea0a08ad55"
+                  },
+                  {
+                      "path":  "data/compass_verdicts/compass_verdicts.jsonl",
+                      "url":  "https://raw.githubusercontent.com/ethxin0011/rlvr_group_correlation/83d5f3ed2260e6b659ddd8b79297c6aa43fe6aec/data/compass_verdicts/compass_verdicts.jsonl",
+                      "bytes":  534927,
+                      "git_blob_sha1":  "3950fd6a9e6453a12b4143807ad218ae377cc99f",
+                      "sha256":  "9252763a96708a95d9baf82dbaef8a4ead83a723c83577f839cfbf2ce269dc69"
+                  },
+                  {
+                      "path":  "data/final/final_report.json",
+                      "url":  "https://raw.githubusercontent.com/ethxin0011/rlvr_group_correlation/83d5f3ed2260e6b659ddd8b79297c6aa43fe6aec/data/final/final_report.json",
+                      "bytes":  4759,
+                      "git_blob_sha1":  "bc7b712629047d965193b5b4620e1aac9763de2f",
+                      "sha256":  "edd95dd60f0fcc45c1ac6e414c23c4c700e783e918c706fb38e282702bb00e8e"
+                  },
+                  {
+                      "path":  "data/gate/gate_report.json",
+                      "url":  "https://raw.githubusercontent.com/ethxin0011/rlvr_group_correlation/83d5f3ed2260e6b659ddd8b79297c6aa43fe6aec/data/gate/gate_report.json",
+                      "bytes":  2148,
+                      "git_blob_sha1":  "fc9f9aa3e5b9960c65ce89d58954632bc46d246b",
+                      "sha256":  "66ab7b193a7b34d92b0ad4be5ada9042e0df1329eddd781070e9e2b5fb8c7dd1"
+                  },
+                  {
+                      "path":  "data/gate/gate_report_7b.json",
+                      "url":  "https://raw.githubusercontent.com/ethxin0011/rlvr_group_correlation/83d5f3ed2260e6b659ddd8b79297c6aa43fe6aec/data/gate/gate_report_7b.json",
+                      "bytes":  2013,
+                      "git_blob_sha1":  "ebcf375d6e13cb7daa0185e1a953d458a5cb43f0",
+                      "sha256":  "94be3704a6707a8b07fd2997bfffc351db783b332d9abf325d88aed88f1e9e14"
+                  },
+                  {
+                      "path":  "data/gold/gate_report.json",
+                      "url":  "https://raw.githubusercontent.com/ethxin0011/rlvr_group_correlation/83d5f3ed2260e6b659ddd8b79297c6aa43fe6aec/data/gold/gate_report.json",
+                      "bytes":  2148,
+                      "git_blob_sha1":  "fc9f9aa3e5b9960c65ce89d58954632bc46d246b",
+                      "sha256":  "66ab7b193a7b34d92b0ad4be5ada9042e0df1329eddd781070e9e2b5fb8c7dd1"
+                  },
+                  {
+                      "path":  "data/gold/gate_report_7b.json",
+                      "url":  "https://raw.githubusercontent.com/ethxin0011/rlvr_group_correlation/83d5f3ed2260e6b659ddd8b79297c6aa43fe6aec/data/gold/gate_report_7b.json",
+                      "bytes":  2013,
+                      "git_blob_sha1":  "ebcf375d6e13cb7daa0185e1a953d458a5cb43f0",
+                      "sha256":  "94be3704a6707a8b07fd2997bfffc351db783b332d9abf325d88aed88f1e9e14"
+                  },
+                  {
+                      "path":  "data/gold/gold_set_1p5b.csv",
+                      "url":  "https://raw.githubusercontent.com/ethxin0011/rlvr_group_correlation/83d5f3ed2260e6b659ddd8b79297c6aa43fe6aec/data/gold/gold_set_1p5b.csv",
+                      "bytes":  2314369,
+                      "git_blob_sha1":  "564cb2cd5cb98c550eb5ab6f9cd63d95506fa44b",
+                      "sha256":  "36839aa5e0316c453c4d9bcbf0b7ebe5db70ad532ad4579f7dd74234ef57444d"
+                  },
+                  {
+                      "path":  "data/gold/gold_set_1p5b_manual_labeled.csv",
+                      "url":  "https://raw.githubusercontent.com/ethxin0011/rlvr_group_correlation/83d5f3ed2260e6b659ddd8b79297c6aa43fe6aec/data/gold/gold_set_1p5b_manual_labeled.csv",
+                      "bytes":  2320128,
+                      "git_blob_sha1":  "c2b4f7aa0740248ca95ea4e6336e1ef5f53155c0",
+                      "sha256":  "90fca106cb07f031a7ac169e009e6ab9cc0839126912218d0763b0ab6e037005"
+                  }
+              ]
+}

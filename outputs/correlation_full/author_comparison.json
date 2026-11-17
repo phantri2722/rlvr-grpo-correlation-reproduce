@@ -1,0 +1,286 @@
+{
+  "measurement": "same published gate-report proxy; different generated corpus",
+  "pooled": {
+    "n_groups": {
+      "ours": 49864,
+      "author": 24998
+    },
+    "preliminary_rho_cat_proxy": {
+      "ours": 0.514,
+      "author": 0.5298
+    },
+    "preliminary_rho_ci95": {
+      "ours": [
+        0.4937,
+        0.5328
+      ],
+      "author": [
+        0.4998,
+        0.5595
+      ]
+    },
+    "kish_n_eff_of_k": {
+      "ours": 1.74,
+      "author": 1.699
+    },
+    "gate1_mixed_group_rate": {
+      "ours": 0.3426,
+      "author": 0.3521
+    },
+    "gate2_mean_primary_cat_share": {
+      "ours": 0.6978,
+      "author": 0.6976
+    },
+    "gate3_verifier_disagreement_rate": {
+      "ours": 0.0246,
+      "author": 0.0261
+    },
+    "gate3_flex_inapplicable_group_rate": {
+      "ours": 0.7978,
+      "author": 0.808
+    }
+  },
+  "icc_difference": -0.015800000000000036,
+  "audit": {
+    "source_groups": {
+      "deepmath": 34895,
+      "gsm8k": 7473,
+      "math": 7496
+    },
+    "extraction_modes": {
+      "last_line": 175786,
+      "boxed": 220222,
+      "answer_phrase": 2904
+    },
+    "group_size_counts": {
+      "8": 49864
+    },
+    "missing_prompt_ids": 0,
+    "extra_prompt_ids": 0,
+    "duplicate_prompt_groups": 0,
+    "n_completions": 398912,
+    "at_640_tokens": 179422,
+    "at_640_token_rate": 0.4497783972404941,
+    "generation_settings": [
+      {
+        "temperature": 0.9,
+        "top_p": 0.95,
+        "seed": 20260904,
+        "groups": 49864
+      }
+    ]
+  },
+  "categories": {
+    "degree_percent": {
+      "ours": {
+        "n_groups": 181,
+        "icc": 0.4629,
+        "n_eff": 1.887,
+        "ci95": [
+          0.2842,
+          0.5714
+        ],
+        "status": "ok"
+      },
+      "author": {
+        "n_groups": 109,
+        "icc": -0.0012,
+        "n_eff": 8.0
+      },
+      "ours_total_groups": 181,
+      "icc_difference": 0.46409999999999996
+    },
+    "interval_or_tuple": {
+      "ours": {
+        "n_groups": 286,
+        "icc": 0.6693,
+        "n_eff": 1.407,
+        "ci95": [
+          0.6206,
+          0.7181
+        ],
+        "status": "ok"
+      },
+      "author": {
+        "n_groups": 147,
+        "icc": 0.6642,
+        "n_eff": 1.416
+      },
+      "ours_total_groups": 286,
+      "icc_difference": 0.005099999999999993
+    },
+    "large_numeric": {
+      "ours": {
+        "n_groups": 462,
+        "icc": 0.4775,
+        "n_eff": 1.842,
+        "ci95": [
+          0.2081,
+          0.6607
+        ],
+        "status": "ok"
+      },
+      "author": {
+        "n_groups": 243,
+        "icc": 0.6603,
+        "n_eff": 1.423
+      },
+      "ours_total_groups": 462,
+      "icc_difference": -0.18280000000000002
+    },
+    "latex_frac": {
+      "ours": {
+        "n_groups": 7692,
+        "icc": 0.4521,
+        "n_eff": 1.921,
+        "ci95": [
+          0.4235,
+          0.4825
+        ],
+        "status": "ok"
+      },
+      "author": {
+        "n_groups": 3826,
+        "icc": 0.4687,
+        "n_eff": 1.869
+      },
+      "ours_total_groups": 7692,
+      "icc_difference": -0.016600000000000004
+    },
+    "latex_sqrt": {
+      "ours": {
+        "n_groups": 539,
+        "icc": 0.6251,
+        "n_eff": 1.488,
+        "ci95": [
+          0.4833,
+          0.7217
+        ],
+        "status": "ok"
+      },
+      "author": {
+        "n_groups": 270,
+        "icc": 0.6851,
+        "n_eff": 1.38
+      },
+      "ours_total_groups": 539,
+      "icc_difference": -0.06000000000000005
+    },
+    "latex_text_unit": {
+      "ours": {
+        "n_groups": 4736,
+        "icc": 0.0351,
+        "n_eff": 6.421,
+        "ci95": [
+          -0.0005,
+          0.0711
+        ],
+        "status": "ok"
+      },
+      "author": {
+        "n_groups": 2444,
+        "icc": -0.0005,
+        "n_eff": 8.0
+      },
+      "ours_total_groups": 4736,
+      "icc_difference": 0.0356
+    },
+    "set_or_list": {
+      "ours": null,
+      "author": null,
+      "ours_total_groups": 29,
+      "icc_difference": null
+    },
+    "small_numeric": {
+      "ours": {
+        "n_groups": 17145,
+        "icc": 0.42,
+        "n_eff": 2.03,
+        "ci95": [
+          0.3716,
+          0.466
+        ],
+        "status": "ok"
+      },
+      "author": {
+        "n_groups": 8648,
+        "icc": 0.381,
+        "n_eff": 2.182
+      },
+      "ours_total_groups": 17145,
+      "icc_difference": 0.03899999999999998
+    },
+    "symbolic_other": {
+      "ours": {
+        "n_groups": 15263,
+        "icc": 0.5443,
+        "n_eff": 1.663,
+        "ci95": [
+          0.4955,
+          0.5843
+        ],
+        "status": "ok"
+      },
+      "author": {
+        "n_groups": 7550,
+        "icc": 0.5863,
+        "n_eff": 1.567
+      },
+      "ours_total_groups": 15263,
+      "icc_difference": -0.04200000000000004
+    },
+    "trailing_period": {
+      "ours": null,
+      "author": null,
+      "ours_total_groups": 27,
+      "icc_difference": null
+    },
+    "trailing_whitespace": {
+      "ours": {
+        "n_groups": 3504,
+        "icc": 0.071,
+        "n_eff": 5.345,
+        "ci95": [
+          0.0348,
+          0.1104
+        ],
+        "status": "ok"
+      },
+      "author": {
+        "n_groups": 1723,
+        "icc": 0.0934,
+        "n_eff": 4.838
+      },
+      "ours_total_groups": 3504,
+      "icc_difference": -0.022400000000000003
+    }
+  },
+  "claim_assessment": {
+    "pooled_clustering": "replicated descriptively for the published disagreement proxy",
+    "effective_size_below_two": true,
+    "category_structure": "mostly similar; degree_percent differs and has sparse disagreement signal",
+    "independent_verifier_error_correlation": "not established without independent correctness labels",
+    "format_as_cause": "not identified; prompt difficulty is not controlled",
+    "stronger_policy_claim": "not tested locally; only the 1.5B corpus was generated"
+  },
+  "degree_percent_sparsity": {
+    "n_groups": 181,
+    "disagreement_count_histogram": {
+      "0": 179,
+      "3": 1,
+      "5": 1
+    },
+    "reference_groups": {
+      "loose": 156,
+      "flex": 25
+    },
+    "source_groups": {
+      "deepmath": 117,
+      "gsm8k": 21,
+      "math": 43
+    },
+    "bootstrap_undefined_resamples": 56,
+    "bootstrap_defined_resamples": 344,
+    "bootstrap_ci_note": "Percentile interval excludes undefined zero-variance resamples and is conditional on a defined ICC; sparse signal (two affected groups) limits stability."
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "unique_verdict_rows": 398912,
+  "all_four_verifiers_match_gate": true,
+  "independent_saved_verdict_icc": 0.5139609858875817,
+  "gate_exit_code": 0
+}

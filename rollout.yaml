@@ -1,0 +1,100 @@
+# Run from the repository root:
+#   kubectl --kubeconfig ./dungdongvao.yaml apply -f rollout.yaml
+#   kubectl --kubeconfig ./dungdongvao.yaml -n default logs -f job/qwen-rollout-retry2
+#
+# Before applying: run ./prepare-k8s.ps1 to upload code and prompts to the PVC.
+# Uses the public vLLM image; no custom image or registry account is needed.
+# Cluster settings were checked using dungdongvao.yaml:
+# - NVIDIA H200, nvidia runtime, nvidia.com/pgpu:NoSchedule taint.
+# - No namespace in the kubeconfig; use the existing default namespace.
+# - local-path provisions storage on the selected node. The default block
+#   storage class specifies vn-central-1a; the GPU node is in vn-north-1b.
+# local-path data survives pod restarts, but not loss of the node's disk.
+# Its 50Gi request is not necessarily an enforced disk quota.
+#
+# Model weights download on first run; the pod needs Hugging Face access.
+# /work is persistent cluster storage, NOT a directory on your local PC.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: qwen-rollout-retry2
+  namespace: default
+spec:
+  # Each instance processes the entire input; keep a single worker.
+  completions: 1
+  parallelism: 1
+  backoffLimit: 1
+  template:
+    spec:
+      restartPolicy: Never
+      runtimeClassName: nvidia
+      nodeSelector:
+        kubernetes.io/os: linux
+        nvidia.com/gpu.product: NVIDIA-H200
+      tolerations:
+        - key: nvidia.com/pgpu
+          operator: Exists
+          effect: NoSchedule
+      containers:
+        - name: generate
+          image: vllm/vllm-openai:v0.8.5
+          workingDir: /work/app
+          command:
+            - /bin/bash
+            - -o
+            - pipefail
+            - -c
+            - |
+              python3 -u /work/app/src/generate.py "$@" 2>&1 | tee -a /work/outputs/full/inference.log
+            - generate
+          args:
+            - --prompts
+            - /work/app/data/prompts_50k.jsonl
+            - --out_dir
+            - /work/outputs/full
+            - --model
+            - Qwen/Qwen2.5-1.5B-Instruct
+            - --model_tag
+            - qwen25-1p5b
+            - --k
+            - "8"
+            - --shard_size
+            - "2000"
+            # Allow room for longer prompts plus up to 640 generated tokens.
+            - --max_model_len
+            - "8192"
+            # For a smoke test, use a separate Job name and output directory,
+            # then uncomment these two lines. Do not reuse smoke-test shards
+            # for the full run: the script skips shards with .done markers.
+            # - --limit
+            # - "16"
+          env:
+            - name: HF_HOME
+              value: /work/huggingface
+            # Retains the v0.8.5 engine used in the earlier image example.
+            # Revisit this setting if you use a different vLLM release.
+            - name: VLLM_USE_V1
+              value: "0"
+            - name: PYTHONUNBUFFERED
+              value: "1"
+          resources:
+            requests:
+              cpu: "4"
+              memory: 16Gi
+            limits:
+              cpu: "8"
+              memory: 24Gi
+              nvidia.com/gpu: 1
+          volumeMounts:
+            - name: storage
+              mountPath: /work
+            - name: shm
+              mountPath: /dev/shm
+      volumes:
+        - name: storage
+          persistentVolumeClaim:
+            claimName: qwen-rollout-storage
+        - name: shm
+          emptyDir:
+            medium: Memory
+            sizeLimit: 4Gi

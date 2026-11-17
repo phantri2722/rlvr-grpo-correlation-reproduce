@@ -1,0 +1,2 @@
+# Preserve published artifact bytes for the recorded SHA-256 hashes.
+author_results/data/** -text

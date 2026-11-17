@@ -1,0 +1,153 @@
+{
+  "arguments": {
+    "rollouts": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups",
+    "out_dir": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\outputs\\author_reproduction",
+    "sample_groups": 0,
+    "seed": 7,
+    "only_model": "qwen25-1p5b",
+    "n_boot": 400
+  },
+  "sampling": "uniform reservoir without replacement; all eight completions retained",
+  "eligible_groups": 49864,
+  "sample_groups": 49864,
+  "sample_sha256": "21f3e0d745743e43e6b7317465fdad71dcfa5be97f400e912fc19a4ddb562765",
+  "inputs": [
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0000.jsonl",
+      "sha256": "2a2a7dc8eb6734772ea1437fa3f2d8db6e0e95ef064620a9c9c1d56a2cf34279",
+      "eligible_groups": 2000
+    },
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0001.jsonl",
+      "sha256": "2c2e5395286d56204cf5f4d7ed294705601c8bd95cc8d1b84773a11c686ac5bb",
+      "eligible_groups": 2000
+    },
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0002.jsonl",
+      "sha256": "716404a648515d66f7a080200912677a4657e8f716d0a2d455b482429434d350",
+      "eligible_groups": 2000
+    },
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0003.jsonl",
+      "sha256": "c19a96471dd05edd98ab83b0a93ce076e824bb6b167a59e2cab136a385521924",
+      "eligible_groups": 2000
+    },
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0004.jsonl",
+      "sha256": "100aeb7a19f9d977ea455f048e70af68992d0932da36a2f47830b62160f8e962",
+      "eligible_groups": 2000
+    },
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0005.jsonl",
+      "sha256": "8d9734b861ab54579ad5504e5322ca52ff22321d366c5b69eb9532cb21c23d73",
+      "eligible_groups": 2000
+    },
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0006.jsonl",
+      "sha256": "4f3ca2cc6f819ab11afc8c22b88bdcd70e56b36fd6d67419f93f4dcad2542a35",
+      "eligible_groups": 2000
+    },
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0007.jsonl",
+      "sha256": "1dd49957711a6380fe76f5a09aa62dccf54bf56028a829309a459a62e87f5c9a",
+      "eligible_groups": 2000
+    },
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0008.jsonl",
+      "sha256": "25ff0f1bc0975193a802aad941ff3f12eb290f7540a808f3f3d32ea524ce15e6",
+      "eligible_groups": 2000
+    },
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0009.jsonl",
+      "sha256": "5cdccca3c11e60036ae5258db476c1d91fb7ae2c186c2afff4248443876319bf",
+      "eligible_groups": 2000
+    },
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0010.jsonl",
+      "sha256": "2e94e7e9f422965eeaf897728aa2e9d89530040567848464d77de659b8f0d30a",
+      "eligible_groups": 2000
+    },
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0011.jsonl",
+      "sha256": "9bce6098545cd39f59fcb11da19dc8a5090d0da1643c303923eaf4db20a9d6aa",
+      "eligible_groups": 2000
+    },
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0012.jsonl",
+      "sha256": "eed770dd2d0ffefd57ee7ab71dcc3045b1049bfb383ff0155dd595e8b56c7fa4",
+      "eligible_groups": 2000
+    },
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0013.jsonl",
+      "sha256": "6b4fb0449a85700c432e4015710a069771b92419ee833570faa708e31376de45",
+      "eligible_groups": 2000
+    },
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0014.jsonl",
+      "sha256": "c22be8a3ecda37f51c80b5a2b1f843e324d6c57ac239d168a81a570bee40193a",
+      "eligible_groups": 2000
+    },
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0015.jsonl",
+      "sha256": "884b7c912cbabc58b9c8d91367a78222bcf195385acd64945d16a2370839a35b",
+      "eligible_groups": 2000
+    },
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0016.jsonl",
+      "sha256": "4a376b3cb3326baaaebbec254a128ef065484fdc290510ba06d75409e2b8e2ab",
+      "eligible_groups": 2000
+    },
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0017.jsonl",
+      "sha256": "75f18c6fa62065698b9187b2034cd95d18944e5cca6841f2c90e917dfb11d334",
+      "eligible_groups": 2000
+    },
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0018.jsonl",
+      "sha256": "821f3bc418eee9582fd615a8b4cd8ef22f22ea1b8ddc35a3bf28f296e61b6493",
+      "eligible_groups": 2000
+    },
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0019.jsonl",
+      "sha256": "6e85846d36615d9164dffc193b2e6ac0a2792f5e59006ba192200935b1f274f9",
+      "eligible_groups": 2000
+    },
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0020.jsonl",
+      "sha256": "f9d157eef1cc08d1b3ba54a22b0b79cd701a05d515047bd8ea7a91fd38d6ef47",
+      "eligible_groups": 2000
+    },
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0021.jsonl",
+      "sha256": "72fc0b961a37448f1aa6033007244d4a4a3ebe83578af4646accadfbbecc6560",
+      "eligible_groups": 2000
+    },
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0022.jsonl",
+      "sha256": "aa8368c0a7fefdd436e5dd5124b5c7b6035d6f27c4f6f05409d9d6a06d0b4d06",
+      "eligible_groups": 2000
+    },
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0023.jsonl",
+      "sha256": "5485f18f1c655996a050f00263c6ac61e49d0eed217c05eac2247b87b1afc93a",
+      "eligible_groups": 2000
+    },
+    {
+      "path": "D:\\Personal\\rlvr-grpo-correlation-reproduce\\data\\grpo_groups\\qwen25-1p5b_shard0024.jsonl",
+      "sha256": "1ced0ddf7aa610957e669103464fb3205b040ca1cb9bed26865456426091246f",
+      "eligible_groups": 1864
+    }
+  ],
+  "selected_group_ids_sha256": "b10d64f53a03cd5ae1b4cfeb70d8a3da254bb234a62e02e5d5aef887f6079522",
+  "python_version": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "code_sha256": {
+    "run_correlation.py": "4e95963985c75cd67cedfdf783c5a8567f5df59d0ade86dea934539a601d78ac",
+    "pilot_gate.py": "12e3a261c3afd1047e35bce82fbf2f38109f9f37001cc6609faba3791477a99c",
+    "rule_verify.py": "e59a1cbf4b7aa5c45c7ffbab0a32fb4c65bb92cddc68f038c775c4847a626f62"
+  },
+  "source_distribution": {
+    "deepmath": 34895,
+    "gsm8k": 7473,
+    "math": 7496
+  }
+}

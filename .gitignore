@@ -220,3 +220,11 @@ __marimo__/
 .streamlit/secrets.toml
 
 dungdongvao.yaml
+
+# Personal cloud GPU command guide
+/GPU-CLOUD-COMMANDS.md
+
+# Generated rollout corpus and reproducible bulk outputs (keep local)
+/data/grpo_groups/
+/outputs/**/*.jsonl
+/outputs/**/*.verify.done

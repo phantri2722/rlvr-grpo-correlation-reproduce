@@ -1,0 +1,45 @@
+# Preparation only: this pod uploads files and does NOT run inference.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: qwen-rollout-storage
+  namespace: default
+spec:
+  accessModes: [ReadWriteOnce]
+  storageClassName: local-path
+  resources:
+    requests:
+      storage: 50Gi
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: qwen-rollout-upload
+  namespace: default
+spec:
+  restartPolicy: Never
+  nodeSelector:
+    kubernetes.io/os: linux
+    nvidia.com/gpu.product: NVIDIA-H200
+  tolerations:
+    - key: nvidia.com/pgpu
+      operator: Exists
+      effect: NoSchedule
+  containers:
+    - name: upload
+      image: busybox:1.37.0
+      command: ["sleep", "86400"]
+      resources:
+        requests:
+          cpu: 100m
+          memory: 64Mi
+        limits:
+          cpu: "1"
+          memory: 256Mi
+      volumeMounts:
+        - name: storage
+          mountPath: /work
+  volumes:
+    - name: storage
+      persistentVolumeClaim:
+        claimName: qwen-rollout-storage
